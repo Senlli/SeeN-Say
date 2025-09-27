@@ -1,0 +1,147 @@
+@charset "utf-8";
+/* Assignment 1 | COMP1073 Client-Side JavaScript */
+
+/* Background & Typography */
+body {
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+    background-color: #fff9e3;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Títle */
+h1 {
+    color: #ff5733;
+    margin-bottom: 25px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px #f9d342;
+}
+
+/* Buttons containers */
+.buttons {
+    margin: 5vh 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Base style of the buttons */
+button {
+    margin: 1vw;
+    border-radius: 50%; /* round buttons */
+    border: 3px solid #333;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 3px 3px 5px #aaa;
+    transition: all 0.2s ease;
+
+    /* Sizes relative to viewport */
+    width: 12vw;
+    height: 12vw;
+    font-size: 1.5vw;
+
+    /* Minimum and maximum sizes */
+    min-width: 60px;
+    min-height: 60px;
+    max-width: 120px;
+    max-height: 120px;
+    min-font-size: 12px;
+}
+
+/* Buttons per type */
+#nounBtn {
+    background: linear-gradient(145deg, #ff4d4d, #ff0000); /* red */
+}
+#verbBtn {
+    background: linear-gradient(145deg, #4d94ff, #0066ff); /* blue */
+}
+#adjBtn {
+    background: linear-gradient(145deg, #33cc33, #009900); /* green */
+}
+#noun2Btn {
+    background: linear-gradient(145deg, #ffcc00, #ff9900); /* yellow-orange */
+    color: #222;
+}
+#placeBtn {
+    background: linear-gradient(145deg, #cc33ff, #9900cc); /* purple */
+}
+#speakBtn {
+    background: linear-gradient(145deg, #ff6699, #ff0066); /* pink */
+}
+#randomStoryBtn {
+    background: linear-gradient(145deg, #00cccc, #009999); /* turquoise */
+}
+#resetBtn {
+    background: linear-gradient(145deg, #ff9933, #ff6600); /* oranges */
+}
+
+/* Hover for all buttons */
+button:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+    box-shadow: 5px 5px 10px #888;
+}
+
+button:active {
+    transform: scale(0.95);       /* se encoge un poquito */
+    box-shadow: 1px 1px 3px #555; /* sombra más corta, parece presionado */
+    filter: brightness(0.9);      /* un poco más oscuro */
+}
+
+/* Optional: fine-tune for small screens */
+@media screen and (max-width: 600px) {
+    button {
+        width: 18vw;
+        height: 18vw;
+        font-size: 3vw;
+    }
+}
+
+/* Text output */
+#storyOutput {
+    margin-top: 5vh;
+    font-size: 2.5vw;
+    font-weight: bold;
+    color: #4b0082;                /* purple */
+    min-height: 6vh;
+    padding: 1.5vw;
+    border: 2px dashed #ff5733;
+    border-radius: 12px;
+    background-color: #fff0f5;     /* lavender */
+    display: inline-block;
+    max-width: 90%;
+    word-wrap: break-word;
+
+    /* Limits for small screens */
+    min-font-size: 16px;
+}
+
+/* Media query for small screens */
+@media screen and (max-width: 600px) {
+    #storyOutput {
+        font-size: 4vw;
+        padding: 3vw;
+        min-height: 8vh;
+    }
+}
+
+/* Adaptable for movile devices */
+@media screen and (max-width: 600px) {
+    button {
+        width: 70px;
+        height: 70px;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    #storyOutput {
+        font-size: 18px;
+    }
+}
+
